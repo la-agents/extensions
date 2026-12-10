@@ -8,6 +8,19 @@ const METABRAIN_DB_PATH = join(homedir(), ".metabrain.db");
 
 export const OFFICIAL_ENTRIES: RegistryEntry[] = [
   {
+    name: "ultra",
+    title: "Ultra",
+    description:
+      "Connect assistants to a team's Ultra workspace: search and update team knowledge, find and run shared skills, and create or find work cards. Official server run by Ultra. Hosted Streamable HTTP server at https://www.ultramcp.com/mcp with a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients; OAuth sign-in, no API key to paste.",
+    icon: "https://www.ultramcp.com/logo.png",
+    homepage: "https://www.ultramcp.com",
+    configuration: {
+      command: "npx",
+      args: ["-y", "mcp-remote", "https://www.ultramcp.com/mcp"],
+    },
+    remoteUrl: "https://www.ultramcp.com/mcp",
+  },
+  {
     name: "extension-dev",
     title: "extension.dev MCP",
     description:
